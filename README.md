@@ -5,4 +5,4 @@ I'm an undergraduate student majoring in Economics and double majoring in Statis
 
 ## Tech Stack
 * **Languages:** Python, SQL, R
-* **Tools:** Pandas, NumPy, Scikit-learn
+* **Tools:** Pandas, NumPy, Matplotlib, Scikit-learn, XGBoost
