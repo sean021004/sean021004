@@ -1,4 +1,4 @@
-## Hello👋, I'm Sunkyu Park
+## Hello👋
 I'm an undergraduate student majoring in Economics and double majoring in Statistics, interested about Motorsport Data Analysis, Race Strategy Optimization.
 
 
